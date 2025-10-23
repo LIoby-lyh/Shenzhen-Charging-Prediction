@@ -1,0 +1,14 @@
+# 忽略 Python 缓存文件
+__pycache__/
+*.pyc
+
+# 忽略虚拟环境文件夹 (如果有的话)
+venv/
+env/
+
+# 忽略IDE/编辑器配置文件
+.vscode/
+.idea/
+
+# 如果数据集过大 (GitHub有100MB文件限制)，可以取消下面一行的注释
+# datasets/
